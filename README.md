@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @hyeonggeonkim
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Hi, I’m Ed Kim
 
-<!---
-hyeonggeonkim/hyeonggeonkim is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m a PhD candidate in the Ji Lab at UC Berkeley. I build optical
+microscopes and develop computational methods for aberration correction.
+
+My projects span high-speed confocal microscopy, adaptive optics,
+and silicon photonics.
+
+[View my portfolio](https://hyeonggeonkim.github.io) · [PFAM code](https://github.com/hyeonggeonkim/PFAM)
